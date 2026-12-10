@@ -28,7 +28,10 @@
 
 ## 1. Gambaran Umum & Arsitektur Standalone
 
-NiagaTrack dirancang untuk menekan biaya operasional toko ritel dan grosir hingga nol rupiah untuk integrasi eksternal:
+NiagaTrack adalah aplikasi web terintegrasi untuk manajemen operasional perdagangan grosir (Wholesale Point of Sale), pengelolaan stok gudang (Warehouse Inventory), penerbitan dokumen pengiriman (Surat Jalan), serta pemantauan lokasi pengiriman kurir secara real-time (Courier Tracking). Website ini dibangun menggunakan framework Laravel dan basis data MySQL dengan arsitektur mandiri (standalone) yang memadukan visualisasi peta interaktif berbasis Leaflet.js dan OpenStreetMap. 
+
+Untuk menjamin keandalan dan keamanan operasional, NiagaTrack dilengkapi pembagian hak akses berbasis peran (Admin/Pemilik, Kasir/Staf Gudang, dan Kurir), pencatatan error aplikasi secara terstruktur (Error Log), 
+serta mekanisme audit dan validasi integritas data langsung di tingkat basis data menggunakan MySQL Trigger.
 
 - **Peta & Pelacakan Kurir Gratis:** Menggunakan **Leaflet.js** dan **OpenStreetMap (OSM)** untuk menampilkan peta interaktif tanpa API key, serta **HTML5 Geolocation API** (`navigator.geolocation.watchPosition()`) bawaan browser kurir.
 - **Transaksi & Pembayaran Internal:** Mendukung pencatatan Tunai (*Cash*) dengan kalkulator kembalian otomatis, Transfer Manual, Uang Muka (*DP*), dan piutang tempo.
