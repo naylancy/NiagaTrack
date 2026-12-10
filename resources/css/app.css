@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* Print Stylesheet Overrides */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    aside, footer, header {
+        display: none !important;
+    }
+    body {
+        background-color: #ffffff !important;
+        color: #111827 !important;
+        font-size: 12pt;
+    }
+    main {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    .print-only {
+        display: block !important;
+    }
+}
