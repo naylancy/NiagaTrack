@@ -23,7 +23,6 @@
 7. [Panduan Instalasi Lokal](#7-panduan-instalasi-lokal)
 8. [Akun Demo & Pengujian](#8-akun-demo--pengujian)
 9. [Catatan Pengujian GPS di HP (HTTPS)](#9-catatan-pengujian-gps-di-hp-https)
-10. [Dokumentasi Terkait](#10-dokumentasi-terkait)
 
 ---
 
@@ -199,14 +198,6 @@ php artisan test
 > [!IMPORTANT]
 > Browser modern membatasi akses sensor GPS (`navigator.geolocation`) hanya pada **Secure Contexts** (`http://localhost` / `http://127.0.0.1` atau **HTTPS**).
 > Jika membuka aplikasi dari HP kurir melalui IP jaringan lokal (`http://192.168.x.x:8000`), browser akan memblokir izin lokasi GPS. Gunakan **Laragon Share**, **Ngrok** (`ngrok http 8000`), atau **Cloudflare Tunnel** agar HP kurir mengakses melalui URL `https://...`.
-
----
-
-## 10. Dokumentasi Terkait
-
-- [UAS_SYSTEM_DOC.md](UAS_SYSTEM_DOC.md) — Arsitektur MVC & 3-Tier, App Flow, App Feature, Use Case Diagram, Class Diagram, Role & Authorization, serta Skalabilitas.
-- [SYSTEM_DOCUMENTATION.md](SYSTEM_DOCUMENTATION.md) — Dokumentasi teknis CSA (*Defense-in-Depth*, skema `system_error_logs` & `db_audit_logs`, dan alur trigger MySQL).
-- [PENTEST_REPORT_NIAGATRACK.md](PENTEST_REPORT_NIAGATRACK.md) — Laporan Penetration Testing, Evaluasi HTTP Security Headers, temuan & remediasi kode, serta panduan screenshot laporan PDF.
 
 ---
 
